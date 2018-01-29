@@ -5,5 +5,7 @@ Here are a few links that will be useful for this semester. Please let me know i
 
 
 [Galaxy Digital](https://www.galaxydigital.com/)
+
 [GivePulse](https://www.givepulse.com/)
+
 [Service Learning](http://www.washington.edu/teaching/teaching-resources/engaging-students-in-learning/service-learning/)
