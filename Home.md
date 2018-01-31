@@ -9,3 +9,6 @@ Here are a few links that will be useful for this semester. Please let me know i
 [GivePulse](https://www.givepulse.com/)
 
 [Service Learning](http://www.washington.edu/teaching/teaching-resources/engaging-students-in-learning/service-learning/)
+
+***
+[Basic Requirements] (https://github.com/kajayr/CAPSTONE/wiki/Basic-Requirements)
