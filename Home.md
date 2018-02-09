@@ -1,4 +1,4 @@
-# **Welcome to the PotLatch wiki!**
+# **Welcome to the Educationary Leap wiki!**
 ![RISE](https://s.bellevuecollege.edu/wp/sites/177/2014/12/cropped-RISE-Logo-CLR.png)
 
 Here are a few links that will be useful for this semester. Please let me know if you have more good links to add.
